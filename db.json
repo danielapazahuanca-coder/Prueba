@@ -1,0 +1,143 @@
+{
+  "customers": [
+    {
+      "id": "CUST-001",
+      "name": "Juan Pérez",
+      "email": "juan.perez@email.com",
+      "phone": "+591 70123456",
+      "address": "Av. 16 de Julio 1234, La Paz"
+    },
+    {
+      "id": "CUST-002",
+      "name": "María González",
+      "email": "maria.gonzalez@email.com",
+      "phone": "+591 71234567",
+      "address": "Calle Comercio 567, La Paz"
+    },
+    {
+      "id": "CUST-003",
+      "name": "Carlos Rodríguez",
+      "email": "carlos.rodriguez@email.com",
+      "phone": "+591 72345678",
+      "address": "Av. Arce 890, La Paz"
+    },
+    {
+      "id": "CUST-004",
+      "name": "Ana Martínez",
+      "email": "ana.martinez@email.com",
+      "phone": "+591 73456789",
+      "address": "Calle 21 de Calacoto 123, La Paz"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-001",
+      "customerId": "CUST-001",
+      "service": "Internet Fibra Óptica 100MB",
+      "period": "Enero 2024",
+      "amount": 250,
+      "status": "paid",
+      "dueDate": "2024-02-15",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-002",
+      "customerId": "CUST-001",
+      "service": "Telefonía Móvil Plan Premium",
+      "period": "Enero 2024",
+      "amount": 150,
+      "status": "pending",
+      "dueDate": "2024-02-15",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-003",
+      "customerId": "CUST-001",
+      "service": "TV Cable HD + Canales Premium",
+      "period": "Enero 2024",
+      "amount": 180,
+      "status": "paid",
+      "dueDate": "2024-02-15",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-004",
+      "customerId": "CUST-002",
+      "service": "Internet Empresarial 200MB",
+      "period": "Enero 2024",
+      "amount": 450,
+      "status": "pending",
+      "dueDate": "2024-02-20",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-005",
+      "customerId": "CUST-002",
+      "service": "Servicio de Electricidad",
+      "period": "Enero 2024",
+      "amount": 320,
+      "status": "pending",
+      "dueDate": "2024-02-20",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-006",
+      "customerId": "CUST-002",
+      "service": "Agua Potable",
+      "period": "Enero 2024",
+      "amount": 85,
+      "status": "overdue",
+      "dueDate": "2024-01-25",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-007",
+      "customerId": "CUST-003",
+      "service": "Internet 50MB",
+      "period": "Enero 2024",
+      "amount": 120,
+      "status": "pending",
+      "dueDate": "2024-02-25",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-008",
+      "customerId": "CUST-003",
+      "service": "Gas Natural",
+      "period": "Enero 2024",
+      "amount": 95,
+      "status": "pending",
+      "dueDate": "2024-02-25",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-009",
+      "customerId": "CUST-004",
+      "service": "Internet 300MB",
+      "period": "Enero 2024",
+      "amount": 380,
+      "status": "pending",
+      "dueDate": "2024-02-28",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "INV-010",
+      "customerId": "CUST-004",
+      "service": "Telefonía Fija",
+      "period": "Enero 2024",
+      "amount": 75,
+      "status": "paid",
+      "dueDate": "2024-02-28",
+      "createdAt": "2024-01-01"
+    }
+  ],
+  "payments": [
+    {
+      "id": "f775",
+      "invoiceId": "INV-001",
+      "customerId": "CUST-001",
+      "amount": 250,
+      "paymentMethod": "cash"
+    }
+  ]
+}
